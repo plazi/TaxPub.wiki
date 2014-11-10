@@ -1,4 +1,3 @@
-Welcome to the TaxPub wiki!
 
 [Latest Release] (https://github.com/tcatapano/TaxPub/releases/tag/v0.5-beta) 
 
